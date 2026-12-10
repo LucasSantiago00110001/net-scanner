@@ -1,0 +1,14 @@
+# binários gerados
+/bin/
+/dist/
+net-scanner
+net-scanner.exe
+
+# testes e cobertura
+*.test
+*.out
+
+# editores e sistema
+.vscode/
+.idea/
+.DS_Store
